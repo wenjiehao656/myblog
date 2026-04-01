@@ -1,0 +1,17 @@
+# Hugo output
+public/
+resources/_gen/
+
+# OS files
+.DS_Store
+Thumbs.db
+.idea/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+package-lock.json
