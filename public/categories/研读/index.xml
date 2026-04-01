@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>研读 on 我的博客</title>
+    <link>http://0.0.0.0:1313/categories/%E7%A0%94%E8%AF%BB/</link>
+    <description>Recent content in 研读 on 我的博客</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Wed, 01 Apr 2026 18:06:58 +0800</lastBuildDate>
+    <atom:link href="http://0.0.0.0:1313/categories/%E7%A0%94%E8%AF%BB/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>资本论研读</title>
+      <link>http://0.0.0.0:1313/posts/my-second-post/</link>
+      <pubDate>Wed, 01 Apr 2026 18:06:58 +0800</pubDate>
+      <guid>http://0.0.0.0:1313/posts/my-second-post/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>我的第一篇博客文章</title>
+      <link>http://0.0.0.0:1313/posts/my-first-post/</link>
+      <pubDate>Wed, 01 Apr 2026 17:58:27 +0800</pubDate>
+      <guid>http://0.0.0.0:1313/posts/my-first-post/</guid>
+      <description>&lt;h1 id=&#34;欢迎来到我的博客&#34;&gt;欢迎来到我的博客！&lt;/h1&gt;&#xA;&lt;p&gt;这是我的第一篇博客文章。我使用 Hugo 和 Stack 主题创建了这个专业的研读博客。&lt;/p&gt;&#xA;&lt;h2 id=&#34;接下来的计划&#34;&gt;接下来的计划&lt;/h2&gt;&#xA;&lt;p&gt;我计划在这个博客上分享：&#xA;我对于《资本论》的研读成果，并做实时分享。&lt;/p&gt;&#xA;&lt;p&gt;感谢你的访问！欢迎继续关注更多内容。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

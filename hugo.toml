@@ -1,0 +1,36 @@
+baseURL = 'https://example.org/'
+locale = 'zh-cn'
+title = '我的博客'
+theme = 'ananke'
+
+# 语言设置
+defaultContentLanguage = 'zh-cn'
+languageCode = 'zh-cn'
+
+# 输出格式
+[outputs]
+home = ['HTML', 'RSS', 'JSON']
+
+# Markdown 设置
+[markup.goldmark.renderer]
+unsafe = true
+
+# 菜单配置
+[[menu.main]]
+identifier = "posts"
+name = "文章"
+url = "/posts/"
+weight = 1
+
+[[menu.main]]
+identifier = "about"
+name = "关于"
+url = "/about/"
+weight = 2
+
+# Ananke 主题参数
+[params]
+description = "专业的技术博客"
+author = "温杰昊"
+background_color_class = "bg-black"
+recent_posts_number = 5
